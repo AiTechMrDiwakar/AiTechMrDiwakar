@@ -1,10 +1,10 @@
 ## 👋 Hi, I'm Diwakar Choubey
 
-**📊 Data Analyst | 🤖 AI/ML Engineer | 💻 Software Developer | 🧠 AI Engineer**
+### 📊 Data Analyst | 🤖 AI/ML Engineer | 💻 Software Developer | 🧠 AI Engineer
 
 Building with Data, Python, Artificial Intelligence and Software — turning ideas into practical technology solutions.
 
-## 🌍 Based in India | 🚀 Building at Global Web System
+### 🌍 Based in India | 🚀 Building at Global Web System
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aitechmrdiwakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitechmrdiwakar/)
@@ -13,90 +13,97 @@ Building with Data, Python, Artificial Intelligence and Software — turning ide
 [![GitHub](https://img.shields.io/badge/GitHub-AiTechDiwakar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AiTechDiwakar)
 
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 I'm a technology enthusiast passionate about **Data Analytics, Artificial Intelligence, Machine Learning and Software Engineering.**
 
 My goal is to develop intelligent software, explore emerging AI technologies and build practical solutions that solve real-world problems.
 
 I believe in continuous learning, hands-on development and turning innovative ideas into useful technology.
 
-## 🎯 My Core Focus Areas
+### 🎯 My Core Focus Areas
 
-**📊 Data Analytics**
+### 📊 Data Analytics
 Microsoft Excel
 SQL
 Power BI
 Data Visualization
 Data Analysis
 
-**🐍 Python Development**
+### 🐍 Python Development
 Python Programming
 Data Processing
 Automation
 Problem Solving
 
-**🤖 Artificial Intelligence**
+### 🤖 Artificial Intelligence
 AI Applications
 Intelligent Systems
 AI Integration
 Generative AI
 
-**🧠 Machine Learning**
+### 🧠 Machine Learning
 ML Fundamentals
 Model Training
 Model Evaluation
 Deep Learning
 
-**💻 Software Engineering**
+### 💻 Software Engineering
 Application Development
 Programming
 REST APIs
 Software Development
 
-**🌐 Generative AI**
+### 🌐 Generative AI
 Large Language Models (LLMs)
 Prompt Engineering
 AI-powered Applications
 AI Integration
 
-**🚀 Currently Working On**
+### 🚀 Currently Working On
 
-**1. AIVORA — AI Assistant**
+### 1. AIVORA — AI Assistant
 Developing an AI assistant prototype focused on intelligent applications and AI-powered communication.
 
-**2. GWS Robot — Robotics Software**
+### 2. GWS Robot — Robotics Software
 Exploring AI-powered robotics software simulation, voice interaction and intelligent system development.
 
-**3. Data Analytics Projects**
+### 3. Data Analytics Projects
 Building data analysis projects, dashboards and data-driven solutions.
 
-**4. AI/ML Learning Projects**
+### 4. AI/ML Learning Projects
 Developing practical knowledge of Machine Learning, Python and Artificial Intelligence through hands-on projects.
 
-## 🛠️ Technologies & Tools
+### 🛠️ Technologies & Tools
 
-**Programming Languages**
+### Programming Languages
 
-Python SQL HTML5 CSS3 JavaScript
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Data Analytics**
+### Data Analytics
 
-Excel Power BI Pandas NumPy
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**AI & Machine Learning**
+### AI & Machine Learning
 
-Machine Learning
-Deep Learning (Learning)
-Generative AI
-Large Language Models (Learning)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8E44AD?style=for-the-badge&logo=openai&logoColor=white)
 
-**Development Tools**
+### Development Tools
 
-Git GitHub VS Code
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
-REST APIs
-
-## 📚 Currently Learning
+### 📚 Currently Learning
 
 Data Structures and Algorithms (DSA)
 Advanced Python Programming
@@ -107,9 +114,9 @@ Generative AI and Large Language Models
 Software Engineering Fundamentals
 AI Model Development and Deployment
 
-## 🏢 Building at Global Web System
+### 🏢 Building at Global Web System
 
-**Global Web System (GWS)**
+### Global Web System (GWS)
 
 Exploring technology concepts and developing software prototypes focused on:
 
@@ -119,9 +126,9 @@ Exploring technology concepts and developing software prototypes focused on:
 🏭 Industrial Automation
 🌐 Digital Innovation
 
-## Built from Jamshedpur for the World.
+### Built from Jamshedpur for the World.
 
-## 🎯 Career Goals
+### 🎯 Career Goals
 
 Grow professionally as a Data Analyst.
 Develop expertise in AI and Machine Learning.
@@ -131,7 +138,7 @@ Strengthen problem-solving and DSA skills.
 Contribute to open-source projects.
 Develop technology that creates real-world impact.
 
-## 🌐 Connect With Me
+### 🌐 Connect With Me
 
 💼 LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-aitechmrdiwakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitechmrdiwakar/)
 
@@ -139,6 +146,6 @@ Develop technology that creates real-world impact.
 
 📧 Email: [![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey11-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey11@gmail.com)
 
-## 🚀 "Learning, Building and Innovating — One Project at a 
+### 🚀 "Learning, Building and Innovating — One Project at a 
 
-✨ *Learning in public · building toward edge-ready AI* ✨
+### ✨ *Learning in public · building toward edge-ready AI* ✨
