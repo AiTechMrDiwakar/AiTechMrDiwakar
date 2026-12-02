@@ -146,6 +146,6 @@ Develop technology that creates real-world impact.
 
 📧 Email: [![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey11-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey11@gmail.com)
 
-### 🚀 "Learning, Building and Innovating — One Project at a 
+### 🚀 "Learning, Building and Innovating — One Project at a time
 
 ### ✨ *Learning in public · building toward edge-ready AI* ✨
