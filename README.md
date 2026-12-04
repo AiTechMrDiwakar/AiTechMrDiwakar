@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://media.giphy.com/media/xT9IgzoKnwF86L9Vv3q/giphy.gif" width="100%" height="200px"/>
+<img src="https://media.giphy.com/media/xT9IgzoKnwF86L9Vv3q/giphy.gif" alt="side image" align="center" width="800" height="auto" />
 <div style="margin-top:-380px; padding-top:100px;">
 </div>
 
