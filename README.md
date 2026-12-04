@@ -1,7 +1,7 @@
 <div align="center">
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=940&height=50&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;I+turn+messy+problems+into+working+systems;Ex+Tata+Steel;Ex+MachineMax"
+  src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=940&height=50&lines=Hey%2C+👋+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;Turning+ideas+into+Practical+Technology+Solutions;Ex-Tata+Steel;Ex-MachineMax;I+turn+messy+Problems+into+Working+Systems"
   align="middle"
   alt="👋Hey, I'm Diwakar Choubey"
   />
@@ -27,6 +27,13 @@ Building with Data, Python, Artificial Intelligence and Software — turning ide
 [![DEV.to](https://img.shields.io/badge/DEV.to-aitechmrdiwakar-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aitechmrdiwakar)
 [![GitHub](https://img.shields.io/badge/GitHub-AiTechDiwakar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AiTechDiwakar)
 
+</div>
+
+<div align="center">
+<img
+  src="https://komarev.com/ghpvc/?username=AiTechMrDiwakarind&color=0079fa&style=flat-square&lable=PROFILE+VIEWS"
+  alt="profile views"
+/>
 </div>
 
 ---
