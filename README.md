@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a5e5-11ea-8bda-1f3a0d8cde9e.gif" alt="side Image" align="center" width="800" height="auto" /> 
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a5e5-11ea-8bda-1f3a0d8cde9e.gif" alt="side Image" align="center" width="100%" height="220px" />
+  
 </div>
 
 <div align="center">
