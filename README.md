@@ -8,7 +8,12 @@ Building with Data, Python, Artificial Intelligence and Software — turning ide
 
 ### 🌍 Based in India | 🚀 Building at Global Web System
 
+</div>
 
+---
+
+<div align="center">
+  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aitechmrdiwakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitechmrdiwakar/)
 [![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey11-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey11@gmail.com)
 [![DEV.to](https://img.shields.io/badge/DEV.to-aitechmrdiwakar-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aitechmrdiwakar)
@@ -16,6 +21,7 @@ Building with Data, Python, Artificial Intelligence and Software — turning ide
 
 </div>
 
+---
 
 ### 👨‍💻 About Me
 I'm a technology enthusiast passionate about **Data Analytics, Artificial Intelligence, Machine Learning and Software Engineering.**
@@ -163,3 +169,13 @@ Develop technology that creates real-world impact.
 ### ✨ *Learning in public · building toward edge-ready AI* ✨
 
 </div>
+
+---
+
+<div align="center">
+  
+[![Diwakar's Streak](https://github-redme-streak-stats.herokuapp.com/?user=AiTechMrDiwakar&theme=dark)](https://github.com/AiTechMrDiwakar)
+
+</div>
+
+---
