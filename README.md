@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/55989361/128639226-1ce666a4-e3a6-4400-bb02-96ca55cb99f9.gif" alt="side Image" align="center" width="800" height="auto" />
-
 <img
   src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=1000&height=50&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;Ex-Tata+Steel;Ex-MachineMax;I+turn+messy+Problems+into+Working+Systems;+Turning+ideas+into+Practicle+Technology+Solutions"
   align="middle"
