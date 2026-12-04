@@ -1,8 +1,9 @@
 <div align="center">
-  
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a5e5-11ea-8bda-1f3a0d8cde9e.gif" width="100%" height="380px" />
 <div style="margin-top:-380px; padding-top:100px;">
+</div>
 
+<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=1000&height=60&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;Ex-Tata+Steel;Ex-MachineMax;I+turn+messy+Problems+into+Working+Systems;+Turning+ideas+into+Practicle+Technology+Solutions"
   align="middle"
   alt="👋Hey, I'm Diwakar Choubey"
