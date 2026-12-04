@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a5e5-11ea-8bda-1f3a0d8cde9e.gif" width="100%" height="380px" />
+<img src="https://media.giphy.com/media/xT9IgzoKnwF86L9Vv3q/giphy.gif" width="100%" height="200px" />
 <div style="margin-top:-380px; padding-top:100px;">
 </div>
 
