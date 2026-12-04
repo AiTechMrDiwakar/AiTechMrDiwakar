@@ -1,7 +1,9 @@
 <div align="center">
 
-## 👋 Hi, I'm Diwakar Choubey
-
+  src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=940&height=50&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;I+turn+messy+problems+into+working+systems;Ex+Tata+Steel;Ex+MachineMax"
+  align="middle"
+  alt="👋Hey, I'm Diwakar Choubey"
+  
 ### 📊 Data Analyst | 🤖 AI/ML Engineer | 💻 Software Developer | 🧠 AI Engineer
 
 Building with Data, Python, Artificial Intelligence and Software — turning ideas into practical technology solutions.
