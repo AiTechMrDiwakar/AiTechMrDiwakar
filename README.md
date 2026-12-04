@@ -1,7 +1,7 @@
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=120&section=header&text=Diwakar%20Choubey&fontSize=30&fontColor=ffffff" width="100" />
-  <img src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=37&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=1000&height=50&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;Ex-Tata+Steel;Ex-MachineMax;I+turn+messy+Problems+into+Working+Systems;+Turning+ideas+into+Practicle+Technology+Solutions"
+  <img src="https://readme-typing-svg.demolab.com?font=Operator+Mono&size=30&duration=2800&pause=2000&color=6497b1&center=true&vCenter=true&width=1000&height=60&lines=Hey%2C+I'm+Diwakar+Choubey;Forward-Deployed+Engineer;Ex-Tata+Steel;Ex-MachineMax;I+turn+messy+Problems+into+Working+Systems;+Turning+ideas+into+Practicle+Technology+Solutions"
   align="middle"
   alt="👋Hey, I'm Diwakar Choubey"
   />
