@@ -188,9 +188,9 @@ Develop technology that creates real-world impact.
 
 <div align="center">
 
-### 📊 Total 10 Repos - Mera Kaam:
+### 📊 Total Repos - Mera Kaam:
   
-<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
 
 <br/><br/>
 
@@ -198,13 +198,21 @@ Develop technology that creates real-world impact.
 
 <br/><br/>
 
-### 💻 10 Repos Me Maine In Languages Me Code Likha:
+## 💻 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=transparent&hide_border=true&langs_count=10" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight" />
 
 <br/>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
+
+## 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night)
+
+## 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=AiTechMrDiwakar&theme=tokyonight&no-frame=true&row=1)
 
 </div>
 
