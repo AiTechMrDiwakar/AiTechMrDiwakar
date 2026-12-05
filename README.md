@@ -188,7 +188,7 @@ Develop technology that creates real-world impact.
 
 <div align="center">
   
-[![Diwakar's Streak](https://github-redme-streak-stats.herokuapp.com/?user=AiTechMrDiwakar&theme=dark)](https://github.com/AiTechMrDiwakar)
+[![Diwakar's Streak](https://github-redme-streak-stats.demolab.com/?user=AiTechMrDiwakar&theme=dark)](https://github.com/AiTechMrDiwakar)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=transparent&hide_border=true)
 
 </div>
