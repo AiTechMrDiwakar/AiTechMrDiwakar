@@ -192,17 +192,11 @@ Develop technology that creates real-world impact.
   
 <img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
 
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true&cache_seconds=0" />
-
-<br/><br/>
 
 ## 💻 Most Used Languages
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight" />
-
-<br/>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
