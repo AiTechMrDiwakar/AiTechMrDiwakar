@@ -185,7 +185,8 @@ Develop technology that creates real-world impact.
 </div>
 
 ---
- 
+ <div align="center">
+   
 ### 📊 Total Repos - Mera Kaam:
 
 <img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight" />
@@ -198,6 +199,7 @@ Develop technology that creates real-world impact.
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night&hide_border=true&area=true" />
 
+</div>
 ---
