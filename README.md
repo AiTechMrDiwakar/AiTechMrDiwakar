@@ -194,7 +194,7 @@ Develop technology that creates real-world impact.
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true&cache_seconds=0" />
 
 <br/><br/>
 
