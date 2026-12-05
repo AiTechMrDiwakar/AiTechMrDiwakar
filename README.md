@@ -193,8 +193,6 @@ Develop technology that creates real-world impact.
 
 ## 💻 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight" />
-
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
 </div>
