@@ -189,8 +189,6 @@ Develop technology that creates real-world impact.
    
 ### 📊 Total Repos - Mera Kaam:
 
-<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight" />
-
 <img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true&cache_seconds=0" />
 
 ## 💻 Most Used Languages
@@ -198,8 +196,6 @@ Develop technology that creates real-world impact.
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight" />
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
