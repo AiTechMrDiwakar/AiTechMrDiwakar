@@ -187,9 +187,24 @@ Develop technology that creates real-world impact.
 ---
 
 <div align="center">
+
+### 📊 Total 10 Repos - Mera Kaam:
   
-[![Diwakar's Streak](https://github-readme-streak-stats.demolab.com/?user=AiTechMrDiwakar&theme=dark)](https://github.com/AiTechMrDiwakar)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=transparent&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true" />
+
+<br/><br/>
+
+### 💻 10 Repos Me Maine In Languages Me Code Likha:
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=transparent&hide_border=true&langs_count=10" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
 </div>
 
