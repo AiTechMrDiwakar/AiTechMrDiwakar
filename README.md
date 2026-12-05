@@ -185,23 +185,19 @@ Develop technology that creates real-world impact.
 </div>
 
 ---
-
-<div align="center">
-
+ 
 ### 📊 Total Repos - Mera Kaam:
-  
-<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=AiTechMrDiwakar&show_icons=true&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=AiTechMrDiwakar&theme=dark&hide_border=true&cache_seconds=0" />
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AiTechMrDiwakar&layout=compact&theme=tokyonight" />
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night)
-
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night" />
 
 ---
