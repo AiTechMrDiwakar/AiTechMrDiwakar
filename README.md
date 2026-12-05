@@ -206,14 +206,6 @@ Develop technology that creates real-world impact.
 
 <img src="https://skillicons.dev/icons?i=c,cpp,cs,go,java,js,py,rust,ts,html,mysql&theme=dark" />
 
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AiTechMrDiwakar&theme=tokyo-night)
-
-## 🏆 GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=AiTechMrDiwakar&theme=tokyonight&no-frame=true&row=1)
-
 </div>
 
 ---
