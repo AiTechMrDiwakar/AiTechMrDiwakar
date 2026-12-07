@@ -22,7 +22,7 @@ Building with Data, Python, Artificial Intelligence and Software — turning ide
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aitechmrdiwakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aitechmrdiwakar/)
-[![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey11-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey11@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey77-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey77@gmail.com)
 [![DEV.to](https://img.shields.io/badge/DEV.to-aitechmrdiwakar-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/aitechmrdiwakar)
 [![GitHub](https://img.shields.io/badge/GitHub-AiTechDiwakar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AiTechDiwakar)
 
@@ -170,7 +170,7 @@ Develop technology that creates real-world impact.
 
 🐙 GitHub: [![GitHub](https://img.shields.io/badge/GitHub-AiTechDiwakar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AiTechDiwakar)
 
-📧 Email: [![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey11-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey11@gmail.com)
+📧 Email: [![Gmail](https://img.shields.io/badge/Gmail-diwakarchoubey77-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diwakarchoubey77@gmail.com)
 
 </div>
 
